@@ -46,8 +46,8 @@ importers:
         specifier: ^5.2.0
         version: 5.2.0
       marked:
-        specifier: ^18.4.4
-        version: 18.4.4
+        specifier: ^18.4.5
+        version: 18.4.5
       process:
         specifier: ^0.11.10
         version: 0.11.10
@@ -89,8 +89,8 @@ importers:
         specifier: 1.2.3
         version: 1.2.3
       '@stylistic/eslint-plugin':
-        specifier: ^6.1.1
-        version: 6.1.1(eslint@10.17.0)
+        specifier: ^6.1.2
+        version: 6.1.2(eslint@10.17.0)
       css-loader:
         specifier: ^7.1.5
         version: 7.1.5(webpack@5.113.0)
@@ -107,11 +107,11 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-plugin-import-x:
-        specifier: ^4.20.4
-        version: 4.20.4(@typescript-eslint/utils@8.74.0)(eslint@10.17.0)(supports-color@8.1.1)
+        specifier: ^4.20.5
+        version: 4.20.5(@typescript-eslint/utils@8.74.0)(eslint@10.17.0)(supports-color@8.1.1)
       eslint-plugin-jsdoc:
-        specifier: ^65.9.3
-        version: 65.9.3(eslint@10.17.0)(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: ^65.10.4
+        version: 65.10.4(eslint@10.17.0)(supports-color@8.1.1)(typescript@6.0.3)
       eslint-plugin-jsonc:
         specifier: ^3.4.2
         version: 3.4.2(eslint@10.17.0)
@@ -126,7 +126,7 @@ importers:
         version: 81.0.2(eslint@10.17.0)(typescript@6.0.3)
       eslint-plugin-vue:
         specifier: ^10.14.0
-        version: 10.14.0(@stylistic/eslint-plugin@6.1.1)(eslint@10.17.0)(vue-eslint-parser@10.5.1)
+        version: 10.14.0(@stylistic/eslint-plugin@6.1.2)(eslint@10.17.0)(vue-eslint-parser@10.5.1)
       eslint-plugin-vuejs-accessibility:
         specifier: ^2.6.3
         version: 2.6.3(eslint@10.17.0)(globals@17.15.1)(supports-color@8.1.1)
@@ -140,8 +140,8 @@ importers:
         specifier: ^5.6.8
         version: 5.6.8(webpack@5.113.0)
       js-yaml:
-        specifier: ^5.6.1
-        version: 5.6.1
+        specifier: ^5.6.2
+        version: 5.6.2
       lefthook:
         specifier: ^2.3.3
         version: 2.3.3
@@ -192,7 +192,7 @@ importers:
         version: 5.113.0(clean-css@5.3.3)(cssnano@10.1.1)(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ^7.3.3
-        version: 7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@5.6.2)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
       webpack-dev-server:
         specifier: ^6.3.0
         version: 6.3.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.113.0)
@@ -836,8 +836,8 @@ packages:
     resolution: {integrity: sha512-t09vSN3MdfsyCHoFcTRCH/iUtG7OJ0CsjzB8cjAmKc/va/kIgeDI/TxsigdncE/4be734m0cvIYwNaV4i2XqAw==}
     engines: {node: '>=10'}
 
-  '@stylistic/eslint-plugin@6.1.1':
-    resolution: {integrity: sha512-PAMvigVKqKJyZs1swJiQzp4dQ9AmsUTdx79VnQ3MSymN6fuyVEeV1nCTy0pvCW5TZJ/5YZdmnrHxT5y/Wvba2A==}
+  '@stylistic/eslint-plugin@6.1.2':
+    resolution: {integrity: sha512-U3zYQc9E3MrVRhL9sl8xzR7qpde3qE6aD6kEPrIQy8nDtuLNUbZCyAqs3/I8RZkES4b91UCU+WPFUvJ5Zdr93A==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -1993,8 +1993,8 @@ packages:
     peerDependencies:
       eslint: '>=8'
 
-  eslint-plugin-import-x@4.20.4:
-    resolution: {integrity: sha512-yQKYwPDIe4S/F59sqE2x3nsQVEbOC3WcSH1rVnkgWs0M8cIRyBIbW9VgOwu2LtrXAvFZ7F3Cdk34gZYdkvN5DQ==}
+  eslint-plugin-import-x@4.20.5:
+    resolution: {integrity: sha512-XdXiy7Lxh+K5wy4rWIIrZ+sGWI/fdwxCmc2qg67MiHCd+J3lRWZX/UuZBCHHCN1+lvqInMmmhCYobmWl+4hqtw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -2009,9 +2009,9 @@ packages:
       eslint-import-resolver-node:
         optional: true
 
-  eslint-plugin-jsdoc@65.9.3:
-    resolution: {integrity: sha512-br1XG/bkFVwsuSr7IrF60aB/srSp4pMZ0tAQbGXTrp2CjxYlZLCxjR9XkRIYX/eJl37Cxy9aVmsZU7Mp/MGjPA==}
-    engines: {node: ^22.22.2 || >=24.15.0}
+  eslint-plugin-jsdoc@65.10.4:
+    resolution: {integrity: sha512-UKaFe+AYKMAY2AD/SUki0nCM5+0wfcTPR0PkDUtSgf0ixNYJyn+bVCQT0gT7MR+JyKd1Vz9I8hU5O68+yl6NCw==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
       typescript: '*'
@@ -2656,8 +2656,8 @@ packages:
     resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
     hasBin: true
 
-  js-yaml@5.6.1:
-    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
+  js-yaml@5.6.2:
+    resolution: {integrity: sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==}
     hasBin: true
 
   jsdoc-type-pratt-parser@9.5.1:
@@ -2826,8 +2826,8 @@ packages:
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
-  marked@18.4.4:
-    resolution: {integrity: sha512-ckL5Z3LCJOwBqkBvc8CyXeLTQEuudO3UPs7aqAt//ffRQX8vsX/T5aIHmyl4ppMXUwQbZCRzGCQVtlYRgPbGkA==}
+  marked@18.4.5:
+    resolution: {integrity: sha512-iabnNqolmUQPpe52I8bWvcPRrqf7Ytl5pxF1Yq3X0A1/+qiCQG0Oj4Pj63WwLuryY0E/Uc6hr852m0VfmKfjlA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -4163,8 +4163,8 @@ packages:
     resolution: {integrity: sha512-dYwyZredl67GyLLIHJnRM3h2PcOmN5SkcgC7eM5DPDEOEl6dLFqVrMg3F1Ea32usj4VSVZtd2H4MtKTNOf6nPg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4907,7 +4907,7 @@ snapshots:
 
   '@sindresorhus/is@4.6.0': {}
 
-  '@stylistic/eslint-plugin@6.1.1(eslint@10.17.0)':
+  '@stylistic/eslint-plugin@6.1.2(eslint@10.17.0)':
     dependencies:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
@@ -5778,7 +5778,7 @@ snapshots:
   cosmiconfig@10.0.1:
     dependencies:
       env-paths: 2.2.1
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
 
   cross-dirname@0.1.0:
     optional: true
@@ -6176,7 +6176,7 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-compat-utils: 0.5.1(eslint@10.17.0)
 
-  eslint-plugin-import-x@4.20.4(@typescript-eslint/utils@8.74.0)(eslint@10.17.0)(supports-color@8.1.1):
+  eslint-plugin-import-x@4.20.5(@typescript-eslint/utils@8.74.0)(eslint@10.17.0)(supports-color@8.1.1):
     dependencies:
       cjs-module-lexer: 2.3.0
       comment-parser: 1.4.11
@@ -6194,7 +6194,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-jsdoc@65.9.3(eslint@10.17.0)(supports-color@8.1.1)(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.10.4(eslint@10.17.0)(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
       '@es-joy/jsdoccomment': 1.2.14
@@ -6244,7 +6244,7 @@ snapshots:
       globals: 15.15.0
       globrex: 0.1.2
       ignore: 5.3.2
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
       semver: 7.8.6
     optionalDependencies:
       ts-declaration-location: 1.0.7(typescript@6.0.3)
@@ -6284,7 +6284,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  eslint-plugin-vue@10.14.0(@stylistic/eslint-plugin@6.1.1)(eslint@10.17.0)(vue-eslint-parser@10.5.1):
+  eslint-plugin-vue@10.14.0(@stylistic/eslint-plugin@6.1.2)(eslint@10.17.0)(vue-eslint-parser@10.5.1):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0)
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -6295,7 +6295,7 @@ snapshots:
       vue-eslint-parser: 10.5.1(eslint@10.17.0)(supports-color@8.1.1)
       xml-name-validator: 5.0.0
     optionalDependencies:
-      '@stylistic/eslint-plugin': 6.1.1(eslint@10.17.0)
+      '@stylistic/eslint-plugin': 6.1.2(eslint@10.17.0)
 
   eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.1)(supports-color@8.1.1):
     dependencies:
@@ -6935,7 +6935,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.6.1:
+  js-yaml@5.6.2:
     dependencies:
       argparse: 3.0.3
 
@@ -7095,7 +7095,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  marked@18.4.4: {}
+  marked@18.4.5: {}
 
   matcher@3.0.0:
     dependencies:
@@ -8283,7 +8283,7 @@ snapshots:
       asn1js: 3.0.10
       tslib: 2.8.1
 
-  webpack-cli@7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@5.6.2)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
@@ -8293,7 +8293,7 @@ snapshots:
       webpack: 5.113.0(clean-css@5.3.3)(cssnano@10.1.1)(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
       json5: 2.2.3
       webpack-dev-server: 6.3.0(supports-color@8.1.1)(webpack-cli@7.3.3)(webpack@5.113.0)
 
@@ -8304,7 +8304,7 @@ snapshots:
       schema-utils: 4.8.7(webpack@5.113.0)
     optionalDependencies:
       webpack: 5.113.0(clean-css@5.3.3)(cssnano@10.1.1)(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -8330,10 +8330,10 @@ snapshots:
       serve-index: 1.9.2(supports-color@8.1.1)
       watchpack: 2.8.0
       webpack-dev-middleware: 8.8.0(webpack@5.113.0)
-      ws: 8.23.1
+      ws: 8.23.4
     optionalDependencies:
       webpack: 5.113.0(clean-css@5.3.3)(cssnano@10.1.1)(csso@5.0.5)(html-minifier-terser@6.1.0)(postcss@8.5.35)(svgo@4.1.0)(webpack-cli@7.3.3)
-      webpack-cli: 7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@5.6.2)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -8368,7 +8368,7 @@ snapshots:
       watchpack: 2.6.4
       webpack-sources: 3.7.1
     optionalDependencies:
-      webpack-cli: 7.3.3(js-yaml@5.6.1)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@5.6.2)(json5@2.2.3)(webpack-dev-server@6.3.0)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -8431,7 +8431,7 @@ snapshots:
     dependencies:
       signal-exit: 4.1.0
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   wsl-utils@1.0.1:
     dependencies:
